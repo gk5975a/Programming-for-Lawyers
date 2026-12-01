@@ -8,10 +8,10 @@ analyzed_contract = "Capstone/ANALYZED_CONTRACT.txt"
 
 with open(analyzed_contract, "w", encoding="utf-8") as f:
  print("=" * 60)
- print("CONTRACT PRIVACY COMPLIANCE AI AGENT")
+ print("CONTRACT PRIVACY LAW COMPLIANCE ANALYZER AI AGENT")
  print("=" * 60)
 
- f.write("\nCONTRACT PRIVACY COMPLIANCE AI AGENT\n")
+ f.write("\nCONTRACT PRIVACY LAW COMPLIANCE ANALYZER AI AGENT\n")
  f.write("=" * 60)
 
 try:
