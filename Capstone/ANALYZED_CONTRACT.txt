@@ -184,7 +184,7 @@ The Business may provide the Vendor with customer names,
 email addresses, telephone numbers and account information
 for purposes of providing the contracted services.
 
-AI explanation:The clause states that the Business will give the Vendor customer names, email addresses, telephone numbers, and account information so the Vendor can perform the services the Business has contracted for.
+AI explanation:The clause states that the Business may give the Vendor customer names, email addresses, telephone numbers, and account information so the Vendor can perform the contracted services.
 
 Clause:4
 
@@ -195,7 +195,7 @@ Original contract wording:4. USE OF PERSONAL INFORMATION
 The Vendor may use personal information to perform the
 services described in this Agreement.
 
-AI explanation:The clause permits the vendor to use any personal information that it receives in order to perform the services described in the agreement, without specifying any limits, purposes, or safeguards.
+AI explanation:The clause states that the Vendor is permitted to use personal information solely for the purpose of performing the services described in the agreement.
 
 Clause:5
 
@@ -206,7 +206,7 @@ Original contract wording:5. DATA RETENTION
 The Vendor may retain customer information for as long
 as reasonably necessary for its business operations.
 
-AI explanation:The clause states that the Vendor may keep customer personal information for as long as is “reasonably necessary” for its business operations, without specifying any concrete retention period or deletion obligations.
+AI explanation:The clause states that the Vendor may keep customer (personal) information for as long as is "reasonably necessary" for its business operations, without specifying any concrete retention period or limits.
 
 Clause:6
 
@@ -218,7 +218,7 @@ The Vendor shall maintain reasonable administrative,
 technical and physical safeguards to protect customer
 information.
 
-AI explanation:The clause requires the vendor to maintain reasonable administrative, technical, and physical safeguards to protect customer information.
+AI explanation:The clause requires the vendor to maintain "reasonable" administrative, technical, and physical safeguards to protect customer information.
 
 Clause:7
 
@@ -229,7 +229,7 @@ Original contract wording:7. SUBCONTRACTORS
 The Vendor may engage subcontractors to assist with
 providing the services.
 
-AI explanation:The clause permits the Vendor to hire subcontractors to help deliver the contracted services, but provides no further detail about the role of those subcontractors or how personal information will be handled.
+AI explanation:The clause permits the vendor to use subcontractors to help provide the services, but does not describe any limitations, obligations, or safeguards related to those subcontractors.
 
 Clause:8
 
@@ -240,4 +240,4 @@ Original contract wording:8. TERMINATION
 Upon termination, the parties shall discuss the handling
 of customer information.
 
-AI explanation:The clause states that, upon termination of the agreement, the parties will discuss how to handle customer information.
+AI explanation:The clause states that when the agreement ends, the parties will discuss how to handle customer information.
