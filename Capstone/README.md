@@ -1,5 +1,5 @@
 
-Name: Gerald Kpangkpari
+Student Name: Gerald Kpangkpari
 
 Date of Graduation: December 20, 2026
 ________________________________________
@@ -7,6 +7,7 @@ ________________________________________
 
                                        CONTRACT PRIVACY LAW COMPLIANCE ANALYZER AI AGENT
                                     =====================================================
+                                    
 This program is a contract privacy law compliance analyzer AI agent that will analyze a vender agreement or contract and offer an assessment of what is required to be compliant with regards to privacy law particularly the California Consumer Protection Act(CCPA) and the California Privacy Rights Laws(CPRA).
 
 Here the agent will  undertake the following,
