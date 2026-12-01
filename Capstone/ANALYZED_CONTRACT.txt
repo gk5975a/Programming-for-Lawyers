@@ -1,0 +1,243 @@
+
+CONTRACT PRIVACY COMPLIANCE AI AGENT
+============================================================
+Step 1: Reading contract...
+Contract successfully read into AI agent!
+
+CONTENT OF CONTRACT AS EXTRACTED IS DISPLAYED AS FOLLOWS
+============================================================
+SAMPLE VENDOR SERVICES AGREEMENT
+
+1. PARTIES
+
+This Agreement is entered into between ABC Company ("Business")
+and XYZ Technologies ("Vendor").
+
+1.1 “Patent Rights” mean Licensor’s legal rights or interests that exist now in the Licensor Patents listed in Schedule A. The Patent Rights shall include any patents, or other intellectual property rights of Licensor which are listed in Schedule A of this Agreement, as well as any other patent or intellectual property right owned by Licensor that is necessary for Licensee to make, use, sell, offer to sell, or import Products, as that term is defined below. 
+ 
+1.2 “Tax” means any tax, levy, impost, deduction, charge, rate, duty, compulsory loan or withholding which is levied or imposed by a governmental agency, together with interest, penalties, charges, fees or other amounts (if any) imposed or made on or in respect of the above. 
+ 
+1.3 “Term” means the period set forth in Article 11. 
+ 
+
+2. SERVICES
+
+The Vendor shall provide cloud-based customer management
+services to the Business.
+
+3. PERSONAL INFORMATION
+
+The Business may provide the Vendor with customer names,
+email addresses, telephone numbers and account information
+for purposes of providing the contracted services.
+
+4. USE OF PERSONAL INFORMATION
+
+The Vendor may use personal information to perform the
+services described in this Agreement.
+
+5. DATA RETENTION
+
+The Vendor may retain customer information for as long
+as reasonably necessary for its business operations.
+
+6. INFORMATION SECURITY
+
+The Vendor shall maintain reasonable administrative,
+technical and physical safeguards to protect customer
+information.
+
+7. SUBCONTRACTORS
+
+The Vendor may engage subcontractors to assist with
+providing the services.
+
+8. TERMINATION
+
+Upon termination, the parties shall discuss the handling
+of customer information.
+
+9. MISCELLANEOUS 
+ 
+9.1 Assignment and Transfers. This Agreement is freely assignable by Licensor (in whole or in part), but is not assignable by Licensee except that Licensee may assign this Agreement to a third party that succeeds to all or substantially all of Licensee’s assets as they relate to the licensed Products (whether by sale, merger, or operation of law), so long as such assignee or transferee agrees in writing to be bound by the terms and conditions of this Agreement. Except as expressly provided in this Article 8.1, Licensee cannot assign, transfer or sublicense any of the rights set forth herein without Licensor’s prior written consent. 
+ 
+9.2 Notices. Any and all notices to be given under this Agreement by either party to the other may be effected by personal delivery in writing, by facsimile, or by mail, registered or certified, postage prepaid with return receipt requested. Notices shall be sent to the parties at their respective addresses set forth on the first page of this Agreement; provided, however, that each party may change its address by written notice to the other party in accordance with this article. Notices delivered personally or by facsimile shall be deemed given as of actual receipt, and mailed notices shall be deemed given as of three (3) days after mailing. 
+ 
+9.3 Severability. If any provision of this Agreement shall be held to be illegal, invalid, or unenforceable by a court of competent jurisdiction, that provision shall be deleted and the remainder of this Agreement shall remain in full force and effect. If any one or more of the provisions contained in this Agreement shall, for any reason, be held to be excessively broad as to duration, geographical scope, activity, or subject, then it shall be construed by limiting and reducing it so as to be enforceable to the extent compatible with the applicable law as it then appears. 
+ 
+9.4 Waiver; Remedies Cumulative. Waiver of any breach of this Agreement by either party shall be ineffective unless in writing signed by the party waiving compliance and shall not be considered a waiver of any other breach. All remedies provided for in this Agreement shall be cumulative and in addition to, and not in lieu of, any other remedies available to either party at law, in equity or otherwise. 
+ 
+9.5 Entire Agreement. This Agreement constitutes the complete and exclusive statement of the agreement between the parties. All previous representations and agreements, whether oral or written, regarding the subject matter of the Agreement are merged in this Agreement. This Agreement may be modified only by a writing signed by the parties. 
+ 
+9.6 No Agency. The parties are independent contractors and nothing in this Agreement shall be construed to create an agency, joint venture, partnership, or other form of business association between the parties. 
+ 
+9.7 Choice of Law; Jurisdiction; Venue. The parties agree to the validity and interpretation of this Agreement and the legal relationship of the parties shall be governed by the laws of the Republic of China. Jurisdiction and venue for resolution of all disputes between the parties shall be in the courts located in Hsinchu, Taiwan, the Republic of China. 
+ 
+9.8 Force Majeure. Neither party hereto shall be liable for failures and delays in performance due to strikes, lockouts, fires, acts of God or the public enemy, riots, incendiaries, interference by civil or military authorities, compliance with the laws of various states/countries, or with the orders of any governmental authorities, delays in transit or delivery on the part of transportation companies, failures of communication facilities, or any failure of sources of material.
+
+================================================================
+THE AI AGENT WILL NOW EXTRACT CLAUSES RELEVANT TO PRIVACY LAW
+================================================================
+Step 2: Identifying privacy clauses...
+
+ Number of privacy-related clauses identified in Contract:{len['privacy_clauses']}
+
+SUMMARY OF IDENTIFIED INFORMAITON PRIVACY RELATED CLAUSES IN THE CONTRACT
+------------------------------------------------------------
+Clause number: 3
+
+Heading: PERSONAL INFORMATION
+
+Categories: Personal information
+
+Location in Contract: T, e, x, t,  , p, a, g, e,  , 1
+
+Exact contract wording of clause:3. PERSONAL INFORMATION
+
+The Business may provide the Vendor with customer names,
+email addresses, telephone numbers and account information
+for purposes of providing the contracted services.
+--------------------------------------------------------------------------------
+Clause number: 4
+
+Heading: USE OF PERSONAL INFORMATION
+
+Categories: Personal information, Use restrictions
+
+Location in Contract: T, e, x, t,  , p, a, g, e,  , 1
+
+Exact contract wording of clause:4. USE OF PERSONAL INFORMATION
+
+The Vendor may use personal information to perform the
+services described in this Agreement.
+--------------------------------------------------------------------------------
+Clause number: 5
+
+Heading: DATA RETENTION
+
+Categories: Personal information, Data retention and deletion
+
+Location in Contract: T, e, x, t,  , p, a, g, e,  , 1
+
+Exact contract wording of clause:5. DATA RETENTION
+
+The Vendor may retain customer information for as long
+as reasonably necessary for its business operations.
+--------------------------------------------------------------------------------
+Clause number: 6
+
+Heading: INFORMATION SECURITY
+
+Categories: Information security
+
+Location in Contract: T, e, x, t,  , p, a, g, e,  , 1
+
+Exact contract wording of clause:6. INFORMATION SECURITY
+
+The Vendor shall maintain reasonable administrative,
+technical and physical safeguards to protect customer
+information.
+--------------------------------------------------------------------------------
+Clause number: 7
+
+Heading: SUBCONTRACTORS
+
+Categories: Subcontractors
+
+Location in Contract: T, e, x, t,  , p, a, g, e,  , 1
+
+Exact contract wording of clause:7. SUBCONTRACTORS
+
+The Vendor may engage subcontractors to assist with
+providing the services.
+--------------------------------------------------------------------------------
+Clause number: 8
+
+Heading: TERMINATION
+
+Categories: Personal information, Data retention and deletion
+
+Location in Contract: T, e, x, t,  , p, a, g, e,  , 1
+
+Exact contract wording of clause:8. TERMINATION
+
+Upon termination, the parties shall discuss the handling
+of customer information.
+--------------------------------------------------------------------------------
+
+==========================================================================================
+ AI AGENT WILL NOW CONNECT TO OLLAMA AND PASS PRIVACY-RELATED CLAUSES TO IT FOR ANALYSIS
+==========================================================================================
+
+Step 3: Analyzing clauses using Ollama...
+
+============================================================
+OLLAMA RETURN ANALYSIS RESULTS TO AI AGENT.
+============================================================
+Clause:3
+
+Heading:PERSONAL INFORMATION
+
+Original contract wording:3. PERSONAL INFORMATION
+
+The Business may provide the Vendor with customer names,
+email addresses, telephone numbers and account information
+for purposes of providing the contracted services.
+
+AI explanation:The clause states that the Business may give the Vendor customer names, email addresses, telephone numbers, and account information so the Vendor can perform the services outlined in the contract.
+
+Clause:4
+
+Heading:USE OF PERSONAL INFORMATION
+
+Original contract wording:4. USE OF PERSONAL INFORMATION
+
+The Vendor may use personal information to perform the
+services described in this Agreement.
+
+AI explanation:The clause states that the Vendor is permitted to use personal information in order to perform the services described in the agreement.
+
+Clause:5
+
+Heading:DATA RETENTION
+
+Original contract wording:5. DATA RETENTION
+
+The Vendor may retain customer information for as long
+as reasonably necessary for its business operations.
+
+AI explanation:The clause allows the vendor to keep customer personal information for an indefinite period, stating only that it may be retained "as long as reasonably necessary for its business operations."
+
+Clause:6
+
+Heading:INFORMATION SECURITY
+
+Original contract wording:6. INFORMATION SECURITY
+
+The Vendor shall maintain reasonable administrative,
+technical and physical safeguards to protect customer
+information.
+
+AI explanation:The clause requires the Vendor to maintain reasonable administrative, technical, and physical safeguards to protect customer information.
+
+Clause:7
+
+Heading:SUBCONTRACTORS
+
+Original contract wording:7. SUBCONTRACTORS
+
+The Vendor may engage subcontractors to assist with
+providing the services.
+
+AI explanation:The clause allows the Vendor to use subcontractors to help deliver the contracted services, but provides no further detail about how personal information will be handled by those subcontractors.
+
+Clause:8
+
+Heading:TERMINATION
+
+Original contract wording:8. TERMINATION
+
+Upon termination, the parties shall discuss the handling
+of customer information.
+
+AI explanation:The clause states that when the agreement ends, the parties will discuss how to handle customer information.

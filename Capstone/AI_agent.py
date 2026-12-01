@@ -183,7 +183,8 @@ try:
     print("\n")
   
     print ("COPY OF ANALYZED CONTRACT IS IN PROGRAM FOLDER UNDER THE NAME, ANALYZED_CONTRACT.TXT") 
-   
+    print("\n")
+    print("\n")
 except Exception as error:
 
   print("\nERROR:", error)
