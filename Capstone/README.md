@@ -29,6 +29,8 @@ HOW PROGRAM WORKS
 This feedback may guide the party to the contract the potential privacy issues to consider when executing the contract.
 A response from ollama is sent to the AI agent which inturn displays the results in codespace terminal and also write the results to a .txt file called ANALYZED_CONTRACT.txt
 
-NB. This program is initiated or run from the AI_agent.py file.
+NB. 
 
+1.This program is initiated or run from the AI_agent.py file.
 
+2.To be sure that the program creates and writes content to the ANALYZED_CONTRACT.txt file, delete that file from Capstone folder before running the AI_agent.py file each time.
